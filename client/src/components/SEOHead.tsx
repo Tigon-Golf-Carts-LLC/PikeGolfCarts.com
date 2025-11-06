@@ -25,8 +25,18 @@ export default function SEOHead({
   ogImageHeight = 630,
   heroBackgroundImage
 }: SEOHeadProps) {
+  // Base domain for absolute URLs
+  const BASE_URL = "https://pikecountygolfcarts.com";
+  
+  // Helper function to convert relative URLs to absolute URLs
+  const toAbsoluteUrl = (url: string | undefined): string => {
+    if (!url) return `${BASE_URL}/attached_assets/Pike%20County%20Golf%20Carts%20(2)_1756138898367.png`;
+    if (url.startsWith('http://') || url.startsWith('https://')) return url;
+    return `${BASE_URL}${url}`;
+  };
+  
   // Use hero background image if provided, otherwise fallback to logo
-  const finalOgImage = ogImage || heroBackgroundImage || "/attached_assets/Pike County Golf Carts (2)_1756138898367.png";
+  const finalOgImage = toAbsoluteUrl(ogImage || heroBackgroundImage);
   useEffect(() => {
     // Set page title
     document.title = title;
@@ -67,25 +77,26 @@ export default function SEOHead({
     }
 
     // Set favicon
+    const faviconUrl = `${BASE_URL}/attached_assets/Pike%20County%20Golf%20Carts%20(2)_1756138898367.png`;
     const existingFavicon = document.querySelector('link[rel="icon"]');
     if (existingFavicon) {
-      existingFavicon.setAttribute("href", "/attached_assets/Pike County Golf Carts (2)_1756138898367.png");
+      existingFavicon.setAttribute("href", faviconUrl);
     } else {
       const favicon = document.createElement("link");
       favicon.rel = "icon";
       favicon.type = "image/png";
-      favicon.href = "/attached_assets/Pike County Golf Carts (2)_1756138898367.png";
+      favicon.href = faviconUrl;
       document.head.appendChild(favicon);
     }
 
     // Set apple touch icon
     const existingAppleIcon = document.querySelector('link[rel="apple-touch-icon"]');
     if (existingAppleIcon) {
-      existingAppleIcon.setAttribute("href", "/attached_assets/Pike County Golf Carts (2)_1756138898367.png");
+      existingAppleIcon.setAttribute("href", faviconUrl);
     } else {
       const appleIcon = document.createElement("link");
       appleIcon.rel = "apple-touch-icon";
-      appleIcon.href = "/attached_assets/Pike County Golf Carts (2)_1756138898367.png";
+      appleIcon.href = faviconUrl;
       document.head.appendChild(appleIcon);
     }
 
@@ -105,7 +116,7 @@ export default function SEOHead({
     updateOGTag("og:title", title);
     updateOGTag("og:description", description);
     updateOGTag("og:type", ogType);
-    updateOGTag("og:image", `https://pikecountygolfcarts.com${finalOgImage}`);
+    updateOGTag("og:image", finalOgImage);
     updateOGTag("og:image:width", ogImageWidth.toString());
     updateOGTag("og:image:height", ogImageHeight.toString());
     updateOGTag("og:site_name", "Pike County Golf Carts");
@@ -130,7 +141,7 @@ export default function SEOHead({
     updateTwitterTag("twitter:card", "summary_large_image");
     updateTwitterTag("twitter:title", title);
     updateTwitterTag("twitter:description", description);
-    updateTwitterTag("twitter:image", `https://pikecountygolfcarts.com${finalOgImage}`);
+    updateTwitterTag("twitter:image", finalOgImage);
     updateTwitterTag("twitter:site", "@lehighgolfcarts");
     updateTwitterTag("twitter:creator", "@lehighgolfcarts");
 
@@ -150,8 +161,8 @@ export default function SEOHead({
         "telephone": "570-535-1535",
         "email": "info@pikecountygolfcarts.com",
         "url": canonicalUrl,
-        "logo": "https://pikecountygolfcarts.com/attached_assets/Pike County Golf Carts (2)_1756138898367.png",
-        "image": `https://pikecountygolfcarts.com${finalOgImage}`,
+        "logo": faviconUrl,
+        "image": finalOgImage,
         "serviceArea": {
           "@type": "GeoCircle",
           "geoMidpoint": {
