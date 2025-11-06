@@ -13,19 +13,19 @@
   
   "icons": [
     {
-      "src": "/attached_assets/Pike%20County%20Golf%20Carts%20(2)_1756138898367.png",
+      "src": "https://pikecountygolfcarts.com/attached_assets/Pike%20County%20Golf%20Carts%20(2)_1756138898367.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "maskable any"
     },
     {
-      "src": "/attached_assets/Pike%20County%20Golf%20Carts%20(2)_1756138898367.png", 
+      "src": "https://pikecountygolfcarts.com/attached_assets/Pike%20County%20Golf%20Carts%20(2)_1756138898367.png", 
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable any"
     },
     {
-      "src": "/favicon.ico",
+      "src": "https://pikecountygolfcarts.com/favicon.ico",
       "sizes": "48x48",
       "type": "image/x-icon"
     }
@@ -47,7 +47,7 @@
       "url": "/inventory",
       "icons": [
         {
-          "src": "/attached_assets/Pike%20County%20Golf%20Carts%20(2)_1756138898367.png",
+          "src": "https://pikecountygolfcarts.com/attached_assets/Pike%20County%20Golf%20Carts%20(2)_1756138898367.png",
           "sizes": "192x192",
           "type": "image/png"
         }
@@ -60,7 +60,7 @@
       "url": "/rentals",
       "icons": [
         {
-          "src": "/attached_assets/Pike%20County%20Golf%20Carts%20(2)_1756138898367.png",
+          "src": "https://pikecountygolfcarts.com/attached_assets/Pike%20County%20Golf%20Carts%20(2)_1756138898367.png",
           "sizes": "192x192",
           "type": "image/png"
         }
@@ -73,7 +73,7 @@
       "url": "/services",
       "icons": [
         {
-          "src": "/attached_assets/Pike%20County%20Golf%20Carts%20(2)_1756138898367.png",
+          "src": "https://pikecountygolfcarts.com/attached_assets/Pike%20County%20Golf%20Carts%20(2)_1756138898367.png",
           "sizes": "192x192",
           "type": "image/png"
         }
@@ -86,7 +86,7 @@
       "url": "/contact",
       "icons": [
         {
-          "src": "/attached_assets/Pike%20County%20Golf%20Carts%20(2)_1756138898367.png",
+          "src": "https://pikecountygolfcarts.com/attached_assets/Pike%20County%20Golf%20Carts%20(2)_1756138898367.png",
           "sizes": "192x192",
           "type": "image/png"
         }
@@ -96,7 +96,7 @@
   
   "screenshots": [
     {
-      "src": "/attached_assets/a-photograph-captures-a-modern-golf-cart_rLoOKN00QDCYiu5YsJ0p9w_Dz9OzmyNQhyGya_DTODF2A_1756144059395.jpeg",
+      "src": "https://pikecountygolfcarts.com/attached_assets/a-photograph-captures-a-modern-golf-cart_rLoOKN00QDCYiu5YsJ0p9w_Dz9OzmyNQhyGya_DTODF2A_1756144059395.jpeg",
       "sizes": "1280x720",
       "type": "image/jpeg",
       "label": "Pike County Golf Carts showroom featuring DENAGO and EVOLUTION electric golf carts"
