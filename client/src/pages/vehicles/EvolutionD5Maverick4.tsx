@@ -14,7 +14,7 @@ export default function EvolutionD5Maverick4() {
         description="Discover the EVOLUTION® D5 Maverick 4 with reliable performance and essential features, perfect for standard 4-passenger transportation needs. Call 1-844-844-6638."
         keywords="EVOLUTION D5 Maverick 4, 4-passenger golf cart, standard features, reliable performance, EVOLUTION dealer Pike County"
         canonicalUrl="https://pikecountygolfcarts.com/vehicles/evolution-d5-maverick-4"
-        ogImage="/attached_assets/EVOLUTIOND5MAVERICK4_1751893115780_1753135231312.jpg"
+        ogImage="https://pikecountygolfcarts.com/attached_assets/EVOLUTIOND5MAVERICK4_1751893115780_1753135231312.jpg"
         ogType="product"
         ogImageWidth={1200}
         ogImageHeight={800}

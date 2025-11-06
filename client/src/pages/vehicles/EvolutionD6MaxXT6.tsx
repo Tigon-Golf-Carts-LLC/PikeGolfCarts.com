@@ -14,7 +14,7 @@ export default function EvolutionD6MaxXT6() {
         description="Experience the EVOLUTION® D6 Max XT6 with maximum off-road capability, six-passenger extreme terrain golf cart with adventure features. Call 1-844-844-6638."
         keywords="EVOLUTION D6 Max XT6, extreme terrain golf cart, 6-passenger off-road, maximum capability, adventure features, EVOLUTION dealer Pike County"
         canonicalUrl="https://pikecountygolfcarts.com/vehicles/evolution-d6-max-xt6"
-        ogImage="/attached_assets/EVOLUTIOND6MAXXT6_1751893159005_1753135437836.jpg"
+        ogImage="https://pikecountygolfcarts.com/attached_assets/EVOLUTIOND6MAXXT6_1751893159005_1753135437836.jpg"
         ogType="product"
         ogImageWidth={1200}
         ogImageHeight={800}

@@ -16,7 +16,7 @@ export default function DenagoEvCity() {
         description="Discover the DENAGO EV CITY lineup and its unique features designed for urban mobility. Street-legal NEV perfect for city transportation and neighborhood use in Pike County, PA."
         keywords="DENAGO EV CITY, street legal electric vehicle, NEV, urban mobility, DENAGO dealer Pike County PA"
         canonicalUrl="https://pikecountygolfcarts.com/vehicle/denago-ev-city"
-        ogImage="/attached_assets/DENAGONEVCITY_1751893047472_1753135231313.jpg"
+        ogImage="https://pikecountygolfcarts.com/attached_assets/DENAGONEVCITY_1751893047472_1753135231313.jpg"
         ogType="product"
       />
       <VehicleSchema 

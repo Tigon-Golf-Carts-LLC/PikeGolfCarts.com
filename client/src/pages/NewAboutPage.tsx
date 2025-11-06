@@ -66,7 +66,7 @@ export default function NewAboutPage() {
         description="Discover Pennsylvania's most trusted golf cart dealer serving all municipalities with premium DENAGO and EVOLUTION vehicles since 2010. Call 1-844-844-6638."
         keywords="Pike County golf carts, about us, golf cart dealer Pennsylvania, DENAGO dealer, EVOLUTION dealer"
         canonicalUrl="https://pikecountygolfcarts.com/about"
-        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_UxqLO1InQtGjDCklOHe0fA_Dz9OzmyNQhyGya_DTODF2A_1756144059396.jpeg"
+        ogImage="https://pikecountygolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_UxqLO1InQtGjDCklOHe0fA_Dz9OzmyNQhyGya_DTODF2A_1756144059396.jpeg"
         ogType="website"
         ogImageWidth={1200}
         ogImageHeight={800}

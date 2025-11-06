@@ -114,7 +114,7 @@ export default function ContactPage() {
         description="Get expert golf cart sales, service, and support from Pike County's premier dealership located at 655 PA-739, Lords Valley, PA 18428. Call 1-844-844-6638."
         keywords="contact Pike County golf carts, golf cart sales Pennsylvania, Pocono Pines showroom, Scranton golf cart service PA"
         canonicalUrl="https://pikecountygolfcarts.com/contact"
-        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_qTxyHWkHTpqA5-VAcbsH3A_4I_G2VlRQP6tVB7Lk85ndw_1756144059397.jpeg"
+        ogImage="https://pikecountygolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_qTxyHWkHTpqA5-VAcbsH3A_4I_G2VlRQP6tVB7Lk85ndw_1756144059397.jpeg"
         ogType="website"
         ogImageWidth={1200}
         ogImageHeight={800}

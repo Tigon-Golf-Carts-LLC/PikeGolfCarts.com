@@ -15,7 +15,7 @@ export default function EvolutionClassic4Plus() {
         description="Experience the EVOLUTION® CLASSIC 4 PLUS with timeless design and modern electric performance where classic styling meets contemporary technology. Call 1-844-844-6638."
         keywords="EVOLUTION CLASSIC 4 PLUS, classic golf cart, premium electric vehicle, traditional styling, EVOLUTION dealer Pike County"
         canonicalUrl="https://pikecountygolfcarts.com/vehicles/evolution-classic-4-plus"
-        ogImage="/attached_assets/EVOLUTIONCLASSIC4PLUS_1751893115779_1753135231314.jpg"
+        ogImage="https://pikecountygolfcarts.com/attached_assets/EVOLUTIONCLASSIC4PLUS_1751893115779_1753135231314.jpg"
         ogType="product"
         ogImageWidth={1200}
         ogImageHeight={800}

@@ -205,7 +205,7 @@ export default function RentalsPage() {
         description="Rent premium electric golf carts throughout Pike County, Pennsylvania with daily, weekly, and monthly options, full insurance, and delivery service. Call 1-844-844-6638."
         keywords="golf cart rental, Pike County rentals, golf cart hire, Pennsylvania golf cart rental"
         canonicalUrl="https://pikecountygolfcarts.com/rentals"
-        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_sDrTTlooRa-KMxJFm6b9DQ_4I_G2VlRQP6tVB7Lk85ndw_1756144059397.jpeg"
+        ogImage="https://pikecountygolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_sDrTTlooRa-KMxJFm6b9DQ_4I_G2VlRQP6tVB7Lk85ndw_1756144059397.jpeg"
         ogType="website"
         ogImageWidth={1200}
         ogImageHeight={800}
